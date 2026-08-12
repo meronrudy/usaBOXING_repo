@@ -2,6 +2,7 @@
 name = "sportcore-instruments"
 version = "0.1.0"
 edition = "2024"
+license.workspace = true
 
 [features]
 default = []
@@ -17,6 +18,6 @@ equestrian = []
 equine = []
 
 [dependencies]
-sportcore-actors = { path = "../../crates/sportcore-actors" }
-sportcore-ids = { path = "../../crates/sportcore-ids" }
-sportcore-units = { path = "../../crates/sportcore-units" }
+sportcore-actors = { path = "../../crates/sportcore-actors", version = "0.1.0" }
+sportcore-ids = { path = "../../crates/sportcore-ids", version = "0.1.0" }
+sportcore-units = { path = "../../crates/sportcore-units", version = "0.1.0" }

@@ -1,6 +1,6 @@
 #![no_std]
 
-use sportcore_kernel::{SportAdapter, SessionMeta};
+use sportcore_kernel::{SessionMeta, SportAdapter};
 
 pub struct Config;
 

@@ -2,6 +2,7 @@
 name = "sportcore-actors"
 version = "0.1.0"
 edition = "2024"
+license.workspace = true
 
 [features]
 default = []
@@ -17,4 +18,4 @@ equestrian = []
 equine = []
 
 [dependencies]
-sportcore-ids = { path = "../../crates/sportcore-ids" }
+sportcore-ids = { path = "../../crates/sportcore-ids", version = "0.1.0" }

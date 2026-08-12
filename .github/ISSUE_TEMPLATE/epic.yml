@@ -1,0 +1,35 @@
+name: Epic
+description: Track one milestone epic in the usaBOXING Venture-Scale Execution program.
+title: "M?.? - "
+labels:
+  - type:epic
+body:
+  - type: input
+    id: milestone
+    attributes:
+      label: Milestone
+      placeholder: M0 - Repository Control
+    validations:
+      required: true
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objective
+      description: What proof does this epic create?
+    validations:
+      required: true
+  - type: textarea
+    id: child_tasks
+    attributes:
+      label: Child Tasks
+      description: List independently closable implementation issues.
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Gate
+    validations:
+      required: true

@@ -2,6 +2,7 @@
 name = "sportcore-qa"
 version = "0.1.0"
 edition = "2024"
+license.workspace = true
 
 [features]
 default = []
@@ -18,3 +19,7 @@ equine = []
 
 [dependencies]
 bitflags = { workspace = true }
+
+[dev-dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }

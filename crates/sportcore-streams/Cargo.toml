@@ -2,6 +2,7 @@
 name = "sportcore-streams"
 version = "0.1.0"
 edition = "2024"
+license.workspace = true
 
 [features]
 default = []
@@ -17,6 +18,6 @@ equestrian = []
 equine = []
 
 [dependencies]
-sportcore-ids = { path = "../../crates/sportcore-ids" }
-sportcore-time = { path = "../../crates/sportcore-time" }
-sportcore-units = { path = "../../crates/sportcore-units" }
+sportcore-ids = { path = "../../crates/sportcore-ids", version = "0.1.0" }
+sportcore-time = { path = "../../crates/sportcore-time", version = "0.1.0" }
+sportcore-units = { path = "../../crates/sportcore-units", version = "0.1.0" }
