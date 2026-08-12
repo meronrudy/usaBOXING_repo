@@ -1,0 +1,36 @@
+name: Implementation Issue
+description: Track one independently closable engineering task.
+title: ""
+labels:
+  - type:feature
+body:
+  - type: input
+    id: parent_epic
+    attributes:
+      label: Parent Epic
+      placeholder: M2.1 - SessionBundle v1
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What exact behavior or file boundary changes?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification
+      value: |
+        - [ ] Tests added or updated
+        - [ ] Docs updated where contracts changed
+        - [ ] Deterministic outputs updated only when intentional

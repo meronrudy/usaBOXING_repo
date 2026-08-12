@@ -1,0 +1,37 @@
+# Rust
+/target/
+**/target/
+
+# Swift and Xcode
+.build/
+**/.build/
+.swiftpm/
+**/.swiftpm/
+DerivedData/
+**/DerivedData/
+xcuserdata/
+**/xcuserdata/
+*.xcuserstate
+
+# macOS and editor state
+.DS_Store
+**/.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local data, secrets, and generated outputs
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.mobileprovision
+/local-data/
+/datasets/local/
+/exports/
+/reports/generated/
+/artifacts/
+/tmp/

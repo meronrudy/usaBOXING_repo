@@ -2,6 +2,7 @@
 name = "sportcore-kernel"
 version = "0.1.0"
 edition = "2024"
+license.workspace = true
 
 [features]
 default = []
@@ -17,12 +18,12 @@ equestrian = []
 equine = []
 
 [dependencies]
-sportcore-actors = { path = "../../crates/sportcore-actors" }
-sportcore-features = { path = "../../crates/sportcore-features" }
-sportcore-ids = { path = "../../crates/sportcore-ids" }
-sportcore-instruments = { path = "../../crates/sportcore-instruments" }
-sportcore-qa = { path = "../../crates/sportcore-qa" }
-sportcore-semantics = { path = "../../crates/sportcore-semantics" }
-sportcore-streams = { path = "../../crates/sportcore-streams" }
-sportcore-time = { path = "../../crates/sportcore-time" }
-sportcore-units = { path = "../../crates/sportcore-units" }
+sportcore-actors = { path = "../../crates/sportcore-actors", version = "0.1.0" }
+sportcore-features = { path = "../../crates/sportcore-features", version = "0.1.0" }
+sportcore-ids = { path = "../../crates/sportcore-ids", version = "0.1.0" }
+sportcore-instruments = { path = "../../crates/sportcore-instruments", version = "0.1.0" }
+sportcore-qa = { path = "../../crates/sportcore-qa", version = "0.1.0" }
+sportcore-semantics = { path = "../../crates/sportcore-semantics", version = "0.1.0" }
+sportcore-streams = { path = "../../crates/sportcore-streams", version = "0.1.0" }
+sportcore-time = { path = "../../crates/sportcore-time", version = "0.1.0" }
+sportcore-units = { path = "../../crates/sportcore-units", version = "0.1.0" }

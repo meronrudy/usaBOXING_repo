@@ -2,6 +2,7 @@
 name = "actor-equine"
 version = "0.1.0"
 edition = "2024"
+license.workspace = true
 
 [features]
 default = []
@@ -17,4 +18,4 @@ equestrian = []
 equine = []
 
 [dependencies]
-sportcore-kernel = { path = "../../crates/sportcore-kernel" }
+sportcore-kernel = { path = "../../crates/sportcore-kernel", version = "0.1.0" }

@@ -1,0 +1,8 @@
+* @meronrudy
+
+/crates/sportcore-kernel/ @meronrudy
+/crates/sportcore-ffi/ @meronrudy
+/runtime/ @meronrudy
+/hosts/ @meronrudy
+/schemas/ @meronrudy
+/docs/adr/ @meronrudy

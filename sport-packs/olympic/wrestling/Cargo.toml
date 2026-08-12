@@ -2,6 +2,7 @@
 name = "sport-olympic-wrestling"
 version = "0.1.0"
 edition = "2021"
+license.workspace = true
 
 [dependencies]
-sportcore-kernel = { path = "../../../crates/sportcore-kernel" }
+sportcore-kernel = { path = "../../../crates/sportcore-kernel", version = "0.1.0" }
